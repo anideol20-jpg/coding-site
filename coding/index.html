@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>프로그래밍 학습 커뮤니티</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+    }
+    header {
+      background-color: #007acc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #1e1e1e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>프로그래밍 배우기 커뮤니티</h1>
+    <p>Visual Studio Code로 배우는 C#, Python 등</p>
+  </header>
+
+  <nav>
+    <a href="#intro">소개</a>
+    <a href="#csharp">C#</a>
+    <a href="#python">Python</a>
+    <a href="#community">커뮤니티</a>
+  </nav>
+
+  <main>
+    <section id="intro" class="card">
+      <h2>환영합니다 👋</h2>
+      <p>
+        배우고 싶은 프로그래밍 언어를 선택하세요.
+        아래 네모 박스를 클릭하면 해당 언어 학습 페이지로 이동합니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <a href="csharp.html" style="text-decoration:none; color:inherit;">
+        <h2>🔷 C# 학습</h2>
+        <p>Unity 게임, 윈도우 프로그램 개발</p>
+        <p>완전 기초부터 객체지향까지</p>
+      </a>
+    </section>
+
+    <section class="card">
+      <a href="python.html" style="text-decoration:none; color:inherit;">
+        <h2>🐍 Python 학습</h2>
+        <p>쉬운 문법, 자동화, AI 기초</p>
+        <p>입문자에게 가장 추천</p>
+      </a>
+    </section>
+
+    <section class="card">
+      <a href="community.html" style="text-decoration:none; color:inherit;">
+        <h2>👥 커뮤니티</h2>
+        <p>질문 · 답변 · 코드 공유</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 프로그래밍 배우기 커뮤니티</p>
+  </footer>
+</body>
+</html>
+<button onclick="openQuiz()">👉 C# 3강으로 이동</button>

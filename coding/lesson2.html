@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C# 2강 - 변수와 자료형</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+    }
+
+    header {
+      background-color: #68217a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    pre {
+      background-color: #1e1e1e;
+      color: #d4d4d4;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    a {
+      color: #68217a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<script>
+  
+</script><script>
+  function checkAnswer() {
+    const q1 = document.getElementById("q1").value.trim().toLowerCase();
+    const q2 = document.getElementById("q2").value.trim().toLowerCase();
+    const q3 = document.getElementById("q3").value.trim().toLowerCase();
+    const result = document.getElementById("result");
+
+    if (q1 === "int" && q2 === "string" && q3 === "bool") {
+      result.style.color = "green";
+      result.textContent = "✅ 정답입니다! 이제 다음 강의로 넘어가세요.";
+    } else {
+      result.style.color = "red";
+      result.textContent = "❌ 틀렸어요. 다시 풀어보세요.";
+    }
+  }
+</script>
+
+
+<body>
+
+  <header>
+    <h1>C# 2강</h1>
+    <p>변수와 자료형</p>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>1. 변수란?</h2>
+      <p>
+        변수는 <strong>값을 저장하는 상자</strong>입니다.<br>
+        프로그램에서 숫자나 글자를 기억하기 위해 사용합니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. 변수 만들기</h2>
+      <p>C#에서 변수는 이렇게 만듭니다.</p>
+
+      <pre>
+int age = 20;
+string name = "홍길동";
+      </pre>
+
+      <p>
+        <strong>int</strong>는 정수,<br>
+        <strong>string</strong>은 글자를 의미합니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. 자주 쓰는 자료형</h2>
+      <ul>
+        <li><strong>int</strong> : 정수</li>
+        <li><strong>double</strong> : 소수</li>
+        <li><strong>string</strong> : 문자열</li>
+        <li><strong>bool</strong> : 참 / 거짓</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. 변수 출력하기</h2>
+      <pre>
+int score = 100;
+Console.WriteLine(score);
+      </pre>
+      <p>변수 이름을 출력하면 저장된 값이 화면에 나옵니다.</p>
+    </section>
+<section class="card">
+  <h2>📝 2강 연습 문제</h2>
+
+  <p><strong>문제 1.</strong> 정수를 저장하는 자료형은?</p>
+  <input type="text" id="q1" style="width:100%;"><br><br>
+
+  <p><strong>문제 2.</strong> 문자열을 저장하는 자료형은?</p>
+  <input type="text" id="q2" style="width:100%;"><br><br>
+
+  <p><strong>문제 3.</strong> 참/거짓을 저장하는 자료형은?</p>
+  <input type="text" id="q3" style="width:100%;"><br><br>
+
+  <button onclick="checkAnswer()">정답 확인</button>
+
+  <p id="result" style="font-weight:bold; margin-top:15px;"></p>
+</section>
+
+</section>
+
+</section>
+
+
+    <section class="card">
+      <h2>다음 강의 ▶</h2>
+      <p>다음 강의에서는 <strong>조건문(if)</strong>을 배웁니다.</p>
+
+      <a href="csharp.html">← C# 1강으로 돌아가기</a><br><br>
+      <a href="lesson3.html">👉 C# 3강으로 이동</a>
+    </section>
+
+  </main>
+
+</body>
+</html>
